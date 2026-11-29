@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-11-29T14:44:39.129253+08:00",
+  "workflow": {
+    "status": "running",
+    "phase": "qualification",
+    "completed": [],
+    "observed_at_server": "2026-11-29T14:38:47.313090+08:00"
+  },
+  "work": "<ROOT>/scratch/nova_bo_17test_20261129_v2",
+  "build": "<ROOT>/scratch/nova_bo_build_20261129_r3",
+  "launch": {
+    "pid": 147058,
+    "work": "<ROOT>/scratch/nova_bo_17test_20261129_v2",
+    "build": "<ROOT>/scratch/nova_bo_build_20261129_r3",
+    "workflow_log": "<SERVER_HOME>/nova_bo_workflow_20261129_v2.log",
+    "archive_sha256": "e73cf66c8d2cbf9921c9643811494dc776ae5a3046d3171d00805fc9067ad353"
+  }
+}

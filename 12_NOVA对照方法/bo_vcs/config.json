@@ -1,0 +1,23 @@
+{
+  "method": "NOVABayesDistVCS",
+  "version": 2,
+  "seed": 42,
+  "workers": 10,
+  "formal_budget": 1000,
+  "smoke_budget": 30,
+  "training_candidates": {"formal": 16, "smoke": 3},
+  "random_initial_candidates": 6,
+  "training_panel": ["aon_timer_smoke_vseq", "aon_timer_prescaler_vseq", "aon_timer_jump_vseq", "aon_timer_stress_all_vseq", "aon_timer_smoke_vseq", "aon_timer_prescaler_vseq", "aon_timer_jump_vseq", "aon_timer_stress_all_vseq"],
+  "parameters": ["escalate", "regwen", "sleep", "aim_bite", "short_gap"],
+  "weight_min": 5,
+  "weight_max": 95,
+  "candidate_pool": 1024,
+  "kernel_length_scales": [0.2, 0.5, 1.0],
+  "noise_variances": [0.01, 0.1],
+  "supported_sequences": ["aon_timer_smoke_vseq", "aon_timer_prescaler_vseq", "aon_timer_jump_vseq", "aon_timer_stress_all_vseq"],
+  "objective": "sum_g |g|*(1-(1-1/|g|)**mean_window_cluster_bin_hits)/4507; fixed 8-run panel, frozen 751 clusters; independent of growing union",
+  "optimizer": "CPU exact RBF Gaussian process + expected improvement; discrete hyperparameter marginal-likelihood search; not SAASBO",
+  "budget_accounting": "128 training + 872 NOVA-selected simulations = 1000 total; all training coverage and simulator CPU/wall costs included; smoke and qualification reported separately",
+  "parameter_transfer": "One globally trained weight vector; apply only to supported physical sequences, including those nested in stress; no per-cluster tuning or SHAP",
+  "failure_policy": "Stop submitting, drain active, preserve failures, no retries and no seed substitution"
+}

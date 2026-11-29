@@ -34,3 +34,6 @@
 2. server preflight 核对真实 V31 simv 与已冻结 canonical XML schema、39×4507 输入和官方 test catalog，不调用 VCS 或消耗正式预算。
 3. 后续实际执行先跑独立30次 smoke，再逐次审计事件、UVM 日志、identity、raw counts，并执行39+30份VDB独立URG合并；通过才跑1000次。
 4. 完成1000次后同样核对1000份日志与1039-VDB并集，才可纳入图表。代码准备、单元测试、preflight均不能当作NOVA仿真结果。
+# 新增 BO 适配版（2026-11-29）
+
+`bo_vcs/` 的方法名为 **NOVABayesDistVCS**，在本文件所述选择器之外添加有限维 SV `dist` 权重的 CPU GP/EI 优化。采用全局固定窗口训练，训练 128 次占用正式 1000 次预算，余下 872 次使用 NOVA 选择及已冻结的全局权重。它不控制 VCS solver 的逐分支概率/优先级，不实现 SAASBO、SHAP 或逐簇微调。具体协议与资格验证的限制以 `bo_vcs/config.json`、`bo_vcs/README.md` 和真实服务器证据为准。原选择器方法和既有六方法均未修改。
