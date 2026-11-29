@@ -1,0 +1,11 @@
+{
+  "submitted": 8,
+  "completed": 7,
+  "failed": 0,
+  "active": 1,
+  "stage": "training",
+  "training_candidates_completed": 0,
+  "coverage_bins": 529,
+  "denominator": 4507,
+  "event_head": "f6f36cbb8ba584cf28329149758ef611d18c5b0046cfb85ebdf21c06e9d5efc8"
+}

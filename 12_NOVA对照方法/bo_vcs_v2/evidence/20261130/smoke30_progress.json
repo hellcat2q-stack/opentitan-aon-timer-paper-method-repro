@@ -1,11 +1,11 @@
 {
-  "submitted": 8,
-  "completed": 7,
+  "submitted": 30,
+  "completed": 30,
   "failed": 0,
-  "active": 1,
-  "stage": "training",
-  "training_candidates_completed": 0,
-  "coverage_bins": 529,
+  "active": 0,
+  "stage": "selection",
+  "training_candidates_completed": 1,
+  "coverage_bins": 775,
   "denominator": 4507,
-  "event_head": "467677d8608597f11354038dd5690dada1df88fdf64129767b0de6e15746ed4a"
+  "event_head": "6fd953d4e0166aa5a068fa5f79dccbd72e7c8ffd6fcaf3a8925916ad60b63a6e"
 }
