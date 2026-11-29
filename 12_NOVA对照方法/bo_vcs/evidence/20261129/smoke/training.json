@@ -1,0 +1,77 @@
+[
+  {
+    "trial": 0,
+    "weights": [
+      50,
+      50,
+      50,
+      50,
+      50
+    ],
+    "objective": 0.15646274625924786,
+    "run_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "optimizer": {
+      "rule": "midpoint_initial",
+      "observations": 0
+    }
+  },
+  {
+    "trial": 1,
+    "weights": [
+      83,
+      62,
+      58,
+      10,
+      8
+    ],
+    "objective": 0.1557710290996316,
+    "run_ids": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "optimizer": {
+      "rule": "seeded_exploration",
+      "observations": 1
+    }
+  },
+  {
+    "trial": 2,
+    "weights": [
+      21,
+      70,
+      59,
+      77,
+      36
+    ],
+    "objective": 0.15522443523275017,
+    "run_ids": [
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "optimizer": {
+      "rule": "seeded_exploration",
+      "observations": 2
+    }
+  }
+]

@@ -1,9 +1,10 @@
 {
   "status": "running",
-  "phase": "smoke",
+  "phase": "formal",
   "completed": [
-    "qualification"
+    "qualification",
+    "smoke"
   ],
-  "observed_at_server": "2026-11-29T14:52:48.821038+08:00",
-  "run_name": "smoke30"
+  "observed_at_server": "2026-11-29T15:07:43.380259+08:00",
+  "run_name": "formal1000"
 }

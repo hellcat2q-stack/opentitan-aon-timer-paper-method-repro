@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "method": "NOVABayesDistVCS",
+  "budget": 30,
+  "completed": 30,
+  "failed": 0,
+  "retried": 0,
+  "final_covered_bins": 711,
+  "bin_count": 4507,
+  "bo_and_nova_decisions_replayed": true,
+  "fixed_window_objectives_recomputed": true,
+  "training_counts_in_total_budget": true,
+  "all_raw_counts_vectors_uvm_seeds_plusargs_verified": true,
+  "protocol_sha256": "09c88001e369fa9e1a715120ff547a0be56e1635ef5fe5b970b7820d0a4c0f08",
+  "event_chain_head": "9602230aabfd4decd10c72ad3b31159d137e330187fb6c45ea06e0077de2915b"
+}
