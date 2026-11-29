@@ -1,0 +1,313 @@
+{
+  "status": "pass",
+  "observed_at": "2026-11-29T22:39:46.372325+08:00",
+  "completion": {
+    "status": "pass",
+    "phase": "complete",
+    "completed": [
+      "qualification",
+      "smoke",
+      "formal"
+    ],
+    "observed_at_server": "2026-11-29T17:44:06.525004+08:00",
+    "run_name": "formal1000"
+  },
+  "summary": {
+    "method": "NOVABayesDistVCS",
+    "status": "completed",
+    "submitted": 1000,
+    "completed": 1000,
+    "failed": 0,
+    "retried": 0,
+    "accepted": 1000,
+    "max_active_workers": 10,
+    "bin_count": 4507,
+    "initial_union_bins": 508,
+    "final_covered_bins": 1817,
+    "final_coverage_percent": 40.31506545373863,
+    "accumulated_simulator_cpu_seconds_all_attempts": 34620.989999999976,
+    "training_simulator_cpu_seconds": 7568.939999999998,
+    "selection_simulator_cpu_seconds": 27052.049999999992,
+    "training_completed": 128,
+    "selection_completed": 872,
+    "model_cpu_seconds": 0.0840100020000003,
+    "model_wall_seconds": 0.08733448758721352,
+    "total_simulator_plus_policy_cpu_seconds": 34726.39336636798,
+    "selector_cpu_seconds": 105.31935636600001,
+    "selector_wall_seconds": 319.1924791447818,
+    "missing_cpu_time_count": 0,
+    "wall_seconds": 9170.07936501503,
+    "policy_sha256": "719aebf86e48258f2691fff88560285295f285b46110a46e88895de959715a63",
+    "event_chain_head": "b2ed05c9e268480cc64ce810cbe95e16e75b68ca83786ea99496fc438c261b81",
+    "frozen_weights": [
+      33,
+      60,
+      36,
+      28,
+      55
+    ],
+    "training_candidates_completed": 16
+  },
+  "audit": {
+    "status": "pass",
+    "method": "NOVABayesDistVCS",
+    "budget": 1000,
+    "completed": 1000,
+    "failed": 0,
+    "retried": 0,
+    "final_covered_bins": 1817,
+    "bin_count": 4507,
+    "bo_and_nova_decisions_replayed": true,
+    "fixed_window_objectives_recomputed": true,
+    "training_counts_in_total_budget": true,
+    "all_raw_counts_vectors_uvm_seeds_plusargs_verified": true,
+    "protocol_sha256": "719aebf86e48258f2691fff88560285295f285b46110a46e88895de959715a63",
+    "event_chain_head": "b2ed05c9e268480cc64ce810cbe95e16e75b68ca83786ea99496fc438c261b81"
+  },
+  "independent_urg_union": {
+    "status": "pass",
+    "run_name": "formal1000",
+    "scope": "Independent detailed total plus separate merged XML identity comparison; status is partial if any definition or covered identity differs",
+    "independent_urg_total_check": "pass",
+    "initial_vdb_count": 39,
+    "accepted_online_vdb_count": 1000,
+    "urg_test_count": 1039,
+    "denominator": 4507,
+    "urg_merged_covered_bins": 1817,
+    "python_union_bins": 1817,
+    "merged_xml_covered_bins": 1817,
+    "merged_xml_bin_count": 4507,
+    "merged_xml_bin_identities_match_vector_union": true,
+    "missing_from_vector_union": [],
+    "extra_in_vector_union": [],
+    "all_bin_definitions_match": true,
+    "definitions_missing_from_merged_xml": [],
+    "definitions_extra_in_merged_xml": [],
+    "protocol_sha256": "719aebf86e48258f2691fff88560285295f285b46110a46e88895de959715a63",
+    "summary_sha256": "a1aa1f26ee203f9e303cfe11c3b26ce57b6185a8bb63fd1b3c1c27a0aaf24816",
+    "initial_csv_sha256": "a73d5cd6bd413d63894a8798ca3f6c20e31d1ebc4e3ddc3459d8b88696536f7d",
+    "urg_groups_sha256": "9449bec6848603c1d4797262d94afe7bcb41701bc8cb4ebefa50a72c8a17c593",
+    "merged_xml_sha256": "6df3b4108211e57841302484535b291e3812ec60c8e479048c0ae9bc63aa6228",
+    "auditor_sha256": "96e9531434af6e0832f19b2e2802be9b31525b99be6c308a6cd114d20a84e24c",
+    "merged_report_compatibility": "Audit-only HTML group title support for both one and two colons; running experiment's converter unchanged",
+    "merged_cross_compatibility": "Audit-only n_cn_d to n_cn normalization on a parsed XML copy; exclusion tuples retained; frozen runner parser unchanged",
+    "normalized_merged_cross_tags": 1,
+    "normalized_singleton_ranges": 2,
+    "limits": "Independent URG merge verifies the total. Exact identity comparison uses the frozen XML parser with audit-only HTML title compatibility and does not independently prove every bin's physical meaning.",
+    "raw_logs_exported": false
+  },
+  "training_candidates_completed": 16,
+  "test_distribution": {
+    "aon_timer_smoke_vseq": {
+      "training": 32,
+      "selection": 44,
+      "simulator_cpu_seconds": 109.90000000000003,
+      "new_bins": 0
+    },
+    "aon_timer_jump_vseq": {
+      "training": 32,
+      "selection": 0,
+      "simulator_cpu_seconds": 52.239999999999995,
+      "new_bins": 169
+    },
+    "aon_timer_prescaler_vseq": {
+      "training": 32,
+      "selection": 0,
+      "simulator_cpu_seconds": 917.3899999999999,
+      "new_bins": 1
+    },
+    "aon_timer_stress_all_vseq": {
+      "training": 32,
+      "selection": 10,
+      "simulator_cpu_seconds": 9643.669999999998,
+      "new_bins": 655
+    },
+    "aon_timer_csr_rw": {
+      "training": 0,
+      "selection": 1,
+      "simulator_cpu_seconds": 0.89,
+      "new_bins": 2
+    },
+    "aon_timer_csr_mem_rw_with_rand_reset": {
+      "training": 0,
+      "selection": 295,
+      "simulator_cpu_seconds": 455.2599999999995,
+      "new_bins": 18
+    },
+    "aon_timer_intr_test": {
+      "training": 0,
+      "selection": 84,
+      "simulator_cpu_seconds": 107.96999999999998,
+      "new_bins": 0
+    },
+    "aon_timer_csr_hw_reset": {
+      "training": 0,
+      "selection": 1,
+      "simulator_cpu_seconds": 1.52,
+      "new_bins": 0
+    },
+    "aon_timer_mem_partial_access": {
+      "training": 0,
+      "selection": 59,
+      "simulator_cpu_seconds": 72.13000000000002,
+      "new_bins": 0
+    },
+    "aon_timer_tl_errors": {
+      "training": 0,
+      "selection": 12,
+      "simulator_cpu_seconds": 32.9,
+      "new_bins": 1
+    },
+    "aon_timer_same_csr_outstanding": {
+      "training": 0,
+      "selection": 1,
+      "simulator_cpu_seconds": 5.1,
+      "new_bins": 0
+    },
+    "aon_timer_sec_cm": {
+      "training": 0,
+      "selection": 23,
+      "simulator_cpu_seconds": 230.75,
+      "new_bins": 2
+    },
+    "aon_timer_mem_walk": {
+      "training": 0,
+      "selection": 56,
+      "simulator_cpu_seconds": 62.96000000000002,
+      "new_bins": 0
+    },
+    "aon_timer_csr_aliasing": {
+      "training": 0,
+      "selection": 2,
+      "simulator_cpu_seconds": 2.6399999999999997,
+      "new_bins": 0
+    },
+    "aon_timer_csr_bit_bash": {
+      "training": 0,
+      "selection": 131,
+      "simulator_cpu_seconds": 1638.6800000000003,
+      "new_bins": 0
+    },
+    "aon_timer_tl_intg_err": {
+      "training": 0,
+      "selection": 123,
+      "simulator_cpu_seconds": 1231.9799999999998,
+      "new_bins": 9
+    },
+    "aon_timer_stress_all_with_rand_reset": {
+      "training": 0,
+      "selection": 30,
+      "simulator_cpu_seconds": 20055.01,
+      "new_bins": 452
+    }
+  },
+  "frozen_source_hashes_verified": true,
+  "published_export_hashes_verified": true,
+  "source_protocol_sha256": "719aebf86e48258f2691fff88560285295f285b46110a46e88895de959715a63",
+  "source_summary_sha256": "a1aa1f26ee203f9e303cfe11c3b26ce57b6185a8bb63fd1b3c1c27a0aaf24816",
+  "source_raw_uvm_audit_sha256": "3c0d98d64b2542bd87de084a840dda1053c9d1ed6401bb0caa058f909df3df0b",
+  "source_event_log_sha256": "c1eeb15775c571290ad90052f49c55bc8823ee9f6c1738b302e22b7764d18ab7",
+  "source_vectors_sha256": "92ea10a50b1a800649e965e57d8f0431c42e05b989492e9f83ccf9a62a24d903",
+  "baseline_comparisons": [
+    {
+      "method": "Full",
+      "summary": {
+        "schema": "aon-timer-stage09-v30-summary-v1",
+        "method": "Full",
+        "status": "completed",
+        "submitted": 1000,
+        "completed": 1000,
+        "failed": 0,
+        "retried": 0,
+        "accepted": 1000,
+        "max_active_workers": 10,
+        "bin_count": 4507,
+        "initial_union_bins": 508,
+        "final_covered_bins": 4124,
+        "final_coverage_percent": 91.50210783226093,
+        "new_bins_beyond_initial": 3616,
+        "accumulated_simulator_cpu_seconds_all_attempts": 228945.62000000005,
+        "accepted_simulator_cpu_seconds": 228945.62000000005,
+        "wall_seconds": 28547.180221796036,
+        "sequence_usage": {
+          "aon_timer_stress_all_vseq": 711,
+          "aon_timer_intr_test": 8,
+          "aon_timer_csr_rw": 9,
+          "aon_timer_mem_walk": 8,
+          "aon_timer_tl_errors": 13,
+          "aon_timer_stress_all_with_rand_reset": 129,
+          "aon_timer_csr_hw_reset": 9,
+          "aon_timer_csr_bit_bash": 8,
+          "aon_timer_csr_aliasing": 8,
+          "aon_timer_same_csr_outstanding": 8,
+          "aon_timer_csr_mem_rw_with_rand_reset": 8,
+          "aon_timer_mem_partial_access": 8,
+          "aon_timer_tl_intg_err": 13,
+          "aon_timer_sec_cm": 8,
+          "aon_timer_smoke_vseq": 11,
+          "aon_timer_jump_vseq": 32,
+          "aon_timer_prescaler_vseq": 9
+        },
+        "steering_enabled": false,
+        "steering_counts": {
+          "disabled": 1000
+        },
+        "policy_sha256": "dd74b18941e97645f23522a47cc5b7829a0bd1fa9d957e4e4bb7aabc01d52355",
+        "event_chain_head": "6b649a99a710a2720cd18aaa6ee5c257e52b0f9e85208401d4938e957fa21601"
+      },
+      "source_summary_sha256": "ccd0d738ce8c498588551bbc726db387cb188c44d80fcf763fc48f503528e631",
+      "audit_status": "pass"
+    },
+    {
+      "method": "RandomSelection",
+      "summary": {
+        "schema": "aon-timer-stage09-v30-summary-v1",
+        "method": "RandomSelection",
+        "status": "completed",
+        "submitted": 1000,
+        "completed": 1000,
+        "failed": 0,
+        "retried": 0,
+        "accepted": 1000,
+        "max_active_workers": 10,
+        "bin_count": 4507,
+        "initial_union_bins": 508,
+        "final_covered_bins": 2353,
+        "final_coverage_percent": 52.20767694697138,
+        "new_bins_beyond_initial": 1845,
+        "accumulated_simulator_cpu_seconds_all_attempts": 60891.080000000045,
+        "accepted_simulator_cpu_seconds": 60891.080000000045,
+        "wall_seconds": 8250.809239387512,
+        "sequence_usage": {
+          "aon_timer_intr_test": 54,
+          "aon_timer_jump_vseq": 66,
+          "aon_timer_csr_mem_rw_with_rand_reset": 65,
+          "aon_timer_smoke_vseq": 51,
+          "aon_timer_tl_errors": 78,
+          "aon_timer_mem_walk": 53,
+          "aon_timer_sec_cm": 45,
+          "aon_timer_mem_partial_access": 69,
+          "aon_timer_csr_rw": 49,
+          "aon_timer_csr_bit_bash": 58,
+          "aon_timer_same_csr_outstanding": 57,
+          "aon_timer_prescaler_vseq": 54,
+          "aon_timer_csr_aliasing": 45,
+          "aon_timer_stress_all_vseq": 60,
+          "aon_timer_csr_hw_reset": 63,
+          "aon_timer_stress_all_with_rand_reset": 74,
+          "aon_timer_tl_intg_err": 59
+        },
+        "steering_enabled": false,
+        "steering_counts": {
+          "disabled": 1000
+        },
+        "policy_sha256": "02cdd74ce99c245402dc0df256cf1d60a2494c6e559814bed4199ed255a0b6a7",
+        "event_chain_head": "407b76f6ee93658d5d4f1521304beb1f09dcd8dd7634c765afdebad62782d96a"
+      },
+      "source_summary_sha256": "ec1181a53563c862e854b5ca982ac4932d3dee91f3dfb2a4245ad394851634e6",
+      "audit_status": "pass"
+    }
+  ],
+  "comparison_limit": "Same corpus, bins, formal submission budget and worker limit; BO uses an independent recompiled testbench and window barriers, so these data alone do not isolate the causal effect of BO.",
+  "new_experiments_launched": false
+}
