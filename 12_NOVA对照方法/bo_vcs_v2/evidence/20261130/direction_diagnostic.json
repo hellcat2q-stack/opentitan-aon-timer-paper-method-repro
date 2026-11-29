@@ -1,0 +1,69 @@
+{
+  "scope": "Read-only counterfactual score diagnostic at every tenth old submission using only then-available history and identical stored ensembles; not a new simulation result.",
+  "decisions_checked": 84,
+  "old_choice_not_in_directed_max": 66,
+  "original_choices": {
+    "aon_timer_stress_all_vseq": 1,
+    "aon_timer_stress_all_with_rand_reset": 2,
+    "aon_timer_tl_intg_err": 15,
+    "aon_timer_intr_test": 8,
+    "aon_timer_csr_mem_rw_with_rand_reset": 23,
+    "aon_timer_csr_bit_bash": 13,
+    "aon_timer_tl_errors": 1,
+    "aon_timer_mem_walk": 6,
+    "aon_timer_mem_partial_access": 7,
+    "aon_timer_smoke_vseq": 7,
+    "aon_timer_sec_cm": 1
+  },
+  "directed_argmax_share": {
+    "aon_timer_stress_all_vseq": 1.0,
+    "aon_timer_stress_all_with_rand_reset": 2.0,
+    "aon_timer_tl_intg_err": 81.0
+  },
+  "examples": [
+    {
+      "run_id": 200,
+      "target": "category_0",
+      "old_choice": "aon_timer_intr_test",
+      "old_symmetric_score": 192.85694021574326,
+      "directed_score_of_old": 0.0,
+      "directed_best": [
+        "aon_timer_tl_intg_err"
+      ],
+      "directed_max": 147.3867224609767
+    },
+    {
+      "run_id": 210,
+      "target": "category_0",
+      "old_choice": "aon_timer_csr_mem_rw_with_rand_reset",
+      "old_symmetric_score": 185.6798965094758,
+      "directed_score_of_old": 97.37565487038104,
+      "directed_best": [
+        "aon_timer_tl_intg_err"
+      ],
+      "directed_max": 111.93882071776675
+    },
+    {
+      "run_id": 220,
+      "target": "category_0",
+      "old_choice": "aon_timer_intr_test",
+      "old_symmetric_score": 193.92979106122078,
+      "directed_score_of_old": 0.0,
+      "directed_best": [
+        "aon_timer_tl_intg_err"
+      ],
+      "directed_max": 133.48203864413952
+    },
+    {
+      "run_id": 230,
+      "target": "category_0",
+      "old_choice": "aon_timer_csr_bit_bash",
+      "old_symmetric_score": 175.74363965775512,
+      "directed_score_of_old": 66.65685424949237,
+      "directed_best": [
+        "aon_timer_tl_intg_err"
+      ],
+      "directed_max": 131.97024655090215
+    }
+  ]
+}

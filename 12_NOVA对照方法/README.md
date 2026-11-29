@@ -1,5 +1,7 @@
 # NOVA 的 AON Timer 17test 对照适配
 
+2026-11-30 增加 `bo_vcs_v2/` 修正版 **NOVABayesDistVCSV2**：修正混合覆盖簇评分、缺失命中得高分、目标停滞、冷启动重复提交，以及全局BO权重没有随目标切换的问题。旧版40.3151%的正式结果完整保留；诊断、修正协议与新批次证据见 `bo_vcs_v2/README.md`。修正版仍用相同BO simv、初始语料、4507分母及1000提交总预算，新正式批次必须先通过独立smoke/审计/URG门禁。
+
 2026-11-29 新增独立的 `bo_vcs/`：**NOVABayesDistVCS**（NOVA 选择＋VCS 分布权重 GP/EI 优化适配版）。正式预算固定为训练 128 次＋后续选择 872 次，总计 1000 次；训练覆盖和耗时全部记账。构建、资格验证、smoke30、事件/覆盖/独立 URG 门禁和正式仿真由 `bo_vcs/workflow_bo.py` 管理。实际状态与开发失败记录见 `bo_vcs/evidence/`；完整范围、未实现的论文功能和运行入口见 `bo_vcs/README.md`。以下原有段落描述保留的 **NOVASelectionVCS**，不能混用两个方法名。
 
 本目录用于新增 NOVA 参考方法，不改动已有六种方法。当前实现名称为 **NOVASelectionVCS**：按 NOVA 第 4 节的覆盖感知选择算法执行真实 VCS/URG 闭环，统一采用既有 17test catalog、39 条初始语料、751 簇和 V31 修复版 simv。代码已实现选择、执行、失败保留、独立审计和 smoke/full 门禁；当前完成情况见 `evidence/validation_20261128.json`，预检查不代表已运行仿真。

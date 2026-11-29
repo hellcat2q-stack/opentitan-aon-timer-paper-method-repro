@@ -1,0 +1,41 @@
+{
+  "scope": "Counterfactual single decision on exactly the feedback available before old run200; not a simulation result or performance prediction.",
+  "old_choice": "aon_timer_intr_test",
+  "old_target": "category_0",
+  "old_score": 192.85694021574326,
+  "repaired_choice": "aon_timer_jump_vseq",
+  "repaired_view": "view_0006",
+  "view_metadata": {
+    "parent_cluster": "category_0",
+    "covergroup": "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bite_thold_hit_cg",
+    "kind": "cross",
+    "point": "wdog_thold_cpXwdog_bite_rst"
+  },
+  "view_bins": 91,
+  "repaired_score_of_old_choice": null,
+  "repaired_eligible_categories": [
+    "aon_timer_smoke_vseq",
+    "aon_timer_jump_vseq",
+    "aon_timer_stress_all_vseq",
+    "aon_timer_stress_all_with_rand_reset"
+  ],
+  "repaired_scores": {
+    "aon_timer_smoke_vseq": 31.0,
+    "aon_timer_prescaler_vseq": null,
+    "aon_timer_jump_vseq": 52.698484809834966,
+    "aon_timer_stress_all_vseq": 42.52691193458118,
+    "aon_timer_intr_test": null,
+    "aon_timer_csr_rw": null,
+    "aon_timer_mem_walk": null,
+    "aon_timer_tl_errors": null,
+    "aon_timer_stress_all_with_rand_reset": 48.49742261192855,
+    "aon_timer_csr_hw_reset": null,
+    "aon_timer_csr_bit_bash": null,
+    "aon_timer_csr_aliasing": null,
+    "aon_timer_same_csr_outstanding": null,
+    "aon_timer_csr_mem_rw_with_rand_reset": null,
+    "aon_timer_mem_partial_access": null,
+    "aon_timer_tl_intg_err": null,
+    "aon_timer_sec_cm": null
+  }
+}

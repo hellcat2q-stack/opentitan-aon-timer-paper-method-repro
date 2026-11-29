@@ -1,0 +1,652 @@
+{
+  "status": "diagnosed_from_real_events",
+  "run_results_sha256": "06072a05df911a00ccbb5be946fe63615ba77432fbee560212f417cc9c742219",
+  "events_sha256": "c1eeb15775c571290ad90052f49c55bc8823ee9f6c1738b302e22b7764d18ab7",
+  "total_selection": 872,
+  "selected_zero_target_hit_history": 0,
+  "all_target_history_zero": 0,
+  "all_category_scores_tied": 0,
+  "target_counts": {
+    "category_0": 837,
+    "category_700": 35
+  },
+  "test_selection_counts": {
+    "aon_timer_intr_test": 84,
+    "aon_timer_stress_all_with_rand_reset": 30,
+    "aon_timer_tl_errors": 12,
+    "aon_timer_tl_intg_err": 123,
+    "aon_timer_csr_mem_rw_with_rand_reset": 295,
+    "aon_timer_csr_rw": 1,
+    "aon_timer_csr_hw_reset": 1,
+    "aon_timer_mem_partial_access": 59,
+    "aon_timer_sec_cm": 23,
+    "aon_timer_same_csr_outstanding": 1,
+    "aon_timer_csr_bit_bash": 131,
+    "aon_timer_mem_walk": 56,
+    "aon_timer_csr_aliasing": 2,
+    "aon_timer_stress_all_vseq": 10,
+    "aon_timer_smoke_vseq": 44
+  },
+  "target_statistics": {
+    "category_0": {
+      "submissions": 837,
+      "global_new_bins": 141,
+      "selected_no_target_hit": 0
+    },
+    "category_700": {
+      "submissions": 35,
+      "global_new_bins": 475,
+      "selected_no_target_hit": 0
+    }
+  },
+  "score_examples": [
+    {
+      "run_id": 159,
+      "test_id": "aon_timer_stress_all_vseq",
+      "target": "category_700",
+      "target_bins": 224,
+      "target_union_hits": 56,
+      "scores": {
+        "aon_timer_smoke_vseq": 41.0,
+        "aon_timer_prescaler_vseq": 60.6690475583121,
+        "aon_timer_jump_vseq": 73.66753757146432,
+        "aon_timer_stress_all_vseq": 94.26237921249256,
+        "aon_timer_intr_test": 41.0,
+        "aon_timer_csr_rw": 66.98275605729685,
+        "aon_timer_mem_walk": 66.98275605729685,
+        "aon_timer_tl_errors": 66.98275605729685,
+        "aon_timer_stress_all_with_rand_reset": 76.75930118551467,
+        "aon_timer_csr_hw_reset": 66.98275605729685,
+        "aon_timer_csr_bit_bash": 66.98275605729685,
+        "aon_timer_csr_aliasing": 66.98275605729685,
+        "aon_timer_same_csr_outstanding": 66.98275605729685,
+        "aon_timer_csr_mem_rw_with_rand_reset": 66.98275605729685,
+        "aon_timer_mem_partial_access": 66.98275605729685,
+        "aon_timer_tl_intg_err": 66.98275605729685,
+        "aon_timer_sec_cm": 66.98275605729685
+      }
+    },
+    {
+      "run_id": 160,
+      "test_id": "aon_timer_stress_all_vseq",
+      "target": "category_700",
+      "target_bins": 224,
+      "target_union_hits": 57,
+      "scores": {
+        "aon_timer_smoke_vseq": 41.0,
+        "aon_timer_prescaler_vseq": 57.426406871192825,
+        "aon_timer_jump_vseq": 70.34630053791653,
+        "aon_timer_stress_all_vseq": 104.99168499735961,
+        "aon_timer_intr_test": 41.0,
+        "aon_timer_csr_rw": 66.98275605729685,
+        "aon_timer_mem_walk": 66.98275605729685,
+        "aon_timer_tl_errors": 66.98275605729685,
+        "aon_timer_stress_all_with_rand_reset": 76.12362669512311,
+        "aon_timer_csr_hw_reset": 66.98275605729685,
+        "aon_timer_csr_bit_bash": 66.98275605729685,
+        "aon_timer_csr_aliasing": 66.98275605729685,
+        "aon_timer_same_csr_outstanding": 66.98275605729685,
+        "aon_timer_csr_mem_rw_with_rand_reset": 66.98275605729685,
+        "aon_timer_mem_partial_access": 66.98275605729685,
+        "aon_timer_tl_intg_err": 66.98275605729685,
+        "aon_timer_sec_cm": 66.98275605729685
+      }
+    },
+    {
+      "run_id": 161,
+      "test_id": "aon_timer_stress_all_with_rand_reset",
+      "target": "category_700",
+      "target_bins": 224,
+      "target_union_hits": 61,
+      "scores": {
+        "aon_timer_smoke_vseq": 39.0,
+        "aon_timer_prescaler_vseq": 55.426406871192825,
+        "aon_timer_jump_vseq": 70.80700236470227,
+        "aon_timer_stress_all_vseq": 97.92705858318449,
+        "aon_timer_intr_test": 39.0,
+        "aon_timer_csr_rw": 66.15432893255067,
+        "aon_timer_mem_walk": 66.15432893255067,
+        "aon_timer_tl_errors": 66.15432893255067,
+        "aon_timer_stress_all_with_rand_reset": 120.7157626876014,
+        "aon_timer_csr_hw_reset": 66.15432893255067,
+        "aon_timer_csr_bit_bash": 66.15432893255067,
+        "aon_timer_csr_aliasing": 66.15432893255067,
+        "aon_timer_same_csr_outstanding": 66.15432893255067,
+        "aon_timer_csr_mem_rw_with_rand_reset": 66.15432893255067,
+        "aon_timer_mem_partial_access": 66.15432893255067,
+        "aon_timer_tl_intg_err": 66.15432893255067,
+        "aon_timer_sec_cm": 66.15432893255067
+      }
+    },
+    {
+      "run_id": 162,
+      "test_id": "aon_timer_stress_all_vseq",
+      "target": "category_700",
+      "target_bins": 224,
+      "target_union_hits": 62,
+      "scores": {
+        "aon_timer_smoke_vseq": 44.0,
+        "aon_timer_prescaler_vseq": 55.66904755831211,
+        "aon_timer_jump_vseq": 65.92868718719141,
+        "aon_timer_stress_all_vseq": 111.53117807806828,
+        "aon_timer_intr_test": 44.0,
+        "aon_timer_csr_rw": 68.22539674441613,
+        "aon_timer_mem_walk": 68.22539674441613,
+        "aon_timer_tl_errors": 68.22539674441613,
+        "aon_timer_stress_all_with_rand_reset": 110.68756027631117,
+        "aon_timer_csr_hw_reset": 68.22539674441613,
+        "aon_timer_csr_bit_bash": 68.22539674441613,
+        "aon_timer_csr_aliasing": 68.22539674441613,
+        "aon_timer_same_csr_outstanding": 68.22539674441613,
+        "aon_timer_csr_mem_rw_with_rand_reset": 68.22539674441613,
+        "aon_timer_mem_partial_access": 68.22539674441613,
+        "aon_timer_tl_intg_err": 68.22539674441613,
+        "aon_timer_sec_cm": 68.22539674441613
+      }
+    }
+  ],
+  "bo_objectives": [
+    {
+      "trial": 0,
+      "weights": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "objective": 0.15646274625924786
+    },
+    {
+      "trial": 1,
+      "weights": [
+        83,
+        62,
+        58,
+        10,
+        8
+      ],
+      "objective": 0.1557710290996316
+    },
+    {
+      "trial": 2,
+      "weights": [
+        21,
+        70,
+        59,
+        77,
+        36
+      ],
+      "objective": 0.15522443523275017
+    },
+    {
+      "trial": 3,
+      "weights": [
+        7,
+        79,
+        16,
+        40,
+        54
+      ],
+      "objective": 0.15667610992222494
+    },
+    {
+      "trial": 4,
+      "weights": [
+        78,
+        43,
+        43,
+        77,
+        5
+      ],
+      "objective": 0.15733149816666855
+    },
+    {
+      "trial": 5,
+      "weights": [
+        64,
+        43,
+        41,
+        33,
+        8
+      ],
+      "objective": 0.1512902880326795
+    },
+    {
+      "trial": 6,
+      "weights": [
+        78,
+        45,
+        42,
+        93,
+        16
+      ],
+      "objective": 0.1568529523982152
+    },
+    {
+      "trial": 7,
+      "weights": [
+        66,
+        47,
+        57,
+        82,
+        12
+      ],
+      "objective": 0.1505783599313764
+    },
+    {
+      "trial": 8,
+      "weights": [
+        82,
+        37,
+        28,
+        72,
+        12
+      ],
+      "objective": 0.1518913887623738
+    },
+    {
+      "trial": 9,
+      "weights": [
+        25,
+        72,
+        35,
+        40,
+        50
+      ],
+      "objective": 0.16319754173992607
+    },
+    {
+      "trial": 10,
+      "weights": [
+        33,
+        60,
+        36,
+        28,
+        55
+      ],
+      "objective": 0.1698043170605665
+    },
+    {
+      "trial": 11,
+      "weights": [
+        30,
+        72,
+        25,
+        17,
+        58
+      ],
+      "objective": 0.16768833978228512
+    },
+    {
+      "trial": 12,
+      "weights": [
+        51,
+        63,
+        27,
+        26,
+        49
+      ],
+      "objective": 0.15748618526506997
+    },
+    {
+      "trial": 13,
+      "weights": [
+        32,
+        66,
+        29,
+        14,
+        56
+      ],
+      "objective": 0.14892911900434894
+    },
+    {
+      "trial": 14,
+      "weights": [
+        35,
+        65,
+        33,
+        25,
+        76
+      ],
+      "objective": 0.15999552208311982
+    },
+    {
+      "trial": 15,
+      "weights": [
+        29,
+        72,
+        13,
+        26,
+        71
+      ],
+      "objective": 0.15427375583204977
+    }
+  ],
+  "cluster_descriptions": {
+    "category_0": {
+      "size": 256,
+      "initial_hits": 47,
+      "final_hits": 112,
+      "structural_groups": {
+        "alert_esc_agent_pkg::alert_handshake_complete_cg": 3,
+        "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg": 1,
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg": 91,
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bite_thold_hit_cg": 91,
+        "cip_base_pkg::intr_cg::SHAPE{(num_interrupts - 1)=1}": 13,
+        "cip_base_pkg::intr_pins_cg::SHAPE{(num_interrupts - 1)=1}": 14,
+        "cip_base_pkg::intr_test_cg::SHAPE{(num_interrupts - 1)=1}": 13,
+        "cip_base_pkg::tl_errors_cg_wrap::tl_errors_cg": 9,
+        "cip_base_pkg::tl_intg_err_cg_wrap::tl_intg_err_cg": 10,
+        "dv_base_reg_pkg::dv_base_lockable_field_cov::regwen_val_when_new_value_written_cg": 2,
+        "dv_lib_pkg::bit_toggle_cg_wrap::bit_toggle_cg": 4,
+        "tb.dut.u_reg.u_prim_reg_we_check.u_prim_onehot_check.u_prim_onehot_check_if::prim_onehot_check_without_addr_fault_if_proxy::onehot_without_addr_fault_cg": 2,
+        "tl_agent_pkg::max_outstanding_cg::SHAPE{max_outstanding=1}": 1,
+        "tl_agent_pkg::pending_req_on_rst_cg": 2
+      },
+      "examples": [
+        "alert_esc_agent_pkg::alert_handshake_complete_cg||cross||alert_handshake_complete||name:completeXalert_triggered||0",
+        "alert_esc_agent_pkg::alert_handshake_complete_cg||variable||cp_handshake_complete||name:complete||0",
+        "alert_esc_agent_pkg::alert_handshake_complete_cg||variable||cp_trans_type||name:alert_triggered||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp||name:auto[41]Xset||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[0]Xauto[1]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[102]Xauto[1]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[111]Xauto[0]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[112]Xauto[0]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[114]Xauto[1]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[115]Xauto[0]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[116]Xauto[1]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst||name:auto[118]Xauto[0]||0"
+      ]
+    },
+    "category_700": {
+      "size": 224,
+      "initial_hits": 15,
+      "final_hits": 83,
+      "structural_groups": {
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg": 10,
+        "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg": 140,
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg": 37,
+        "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bite_thold_hit_cg": 37
+      },
+      "examples": [
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||bark_thold_cp||name:bark[536870909:671088635]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||bark_thold_cp||name:bark_0||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||prescale_cp||name:prescale[0x1fd:0x27b]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0x37fffffffffffff3:0x3bfffffffffffff1]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0x47ffffffffffffef:0x4bffffffffffffed]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0x8fffffffffffffdd:0x93ffffffffffffdb]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0x9bffffffffffffda:0x9fffffffffffffd8]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0xa7ffffffffffffd7:0xabffffffffffffd5]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0xcbffffffffffffce:0xcfffffffffffffcc]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::timer_cfg_cg||variable||wkup_thold_cp||name:wkup[0xdbffffffffffffca:0xdfffffffffffffc8]||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp||name:auto[100]Xset||0",
+        "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp||name:auto[105]Xunset||0"
+      ]
+    }
+  },
+  "structural_view_count": 2048,
+  "mixed_parent_cluster_count": 666,
+  "largest_structural_views": [
+    {
+      "parent": "category_282",
+      "structure": "tl_agent_pkg::tl_a_chan_cov_cg::SHAPE{(2 << ((valid_source_width - 1) - 1))=128}||variable||cp_source",
+      "size": 129,
+      "initial_hits": 129,
+      "final_hits": 129
+    },
+    {
+      "parent": "category_0",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bite_thold_hit_cg||cross||wdog_thold_cpXwdog_bite_rst",
+      "size": 91,
+      "initial_hits": 3,
+      "final_hits": 19
+    },
+    {
+      "parent": "category_0",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::watchdog_timer_bark_thold_hit_cg||cross||wdog_thold_cpXwdog_bark_rst",
+      "size": 90,
+      "initial_hits": 4,
+      "final_hits": 28
+    },
+    {
+      "parent": "category_700",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp",
+      "size": 70,
+      "initial_hits": 2,
+      "final_hits": 18
+    },
+    {
+      "parent": "category_718",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp",
+      "size": 56,
+      "initial_hits": 1,
+      "final_hits": 15
+    },
+    {
+      "parent": "category_707",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp",
+      "size": 52,
+      "initial_hits": 2,
+      "final_hits": 11
+    },
+    {
+      "parent": "category_682",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp",
+      "size": 51,
+      "initial_hits": 2,
+      "final_hits": 13
+    },
+    {
+      "parent": "category_701",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp",
+      "size": 47,
+      "initial_hits": 1,
+      "final_hits": 10
+    },
+    {
+      "parent": "category_203",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||cross||wkup_thold_cpXwkup_int_cp",
+      "size": 45,
+      "initial_hits": 3,
+      "final_hits": 12
+    },
+    {
+      "parent": "category_718",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||variable||wkup_count_cp",
+      "size": 40,
+      "initial_hits": 3,
+      "final_hits": 21
+    },
+    {
+      "parent": "category_700",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||variable||wkup_thold_cp",
+      "size": 37,
+      "initial_hits": 2,
+      "final_hits": 18
+    },
+    {
+      "parent": "category_707",
+      "structure": "aon_timer_env_pkg::aon_timer_env_cov::wake_up_timer_thold_hit_cg||variable||wkup_thold_cp",
+      "size": 36,
+      "initial_hits": 3,
+      "final_hits": 15
+    }
+  ],
+  "per_arm_target_union": {
+    "category_0": {
+      "aon_timer_smoke_vseq": {
+        "runs": 86,
+        "unique_target_bins": 30,
+        "mean_target_bins": 21.267441860465116
+      },
+      "aon_timer_prescaler_vseq": {
+        "runs": 42,
+        "unique_target_bins": 21,
+        "mean_target_bins": 21.0
+      },
+      "aon_timer_jump_vseq": {
+        "runs": 42,
+        "unique_target_bins": 39,
+        "mean_target_bins": 21.571428571428573
+      },
+      "aon_timer_stress_all_vseq": {
+        "runs": 51,
+        "unique_target_bins": 68,
+        "mean_target_bins": 39.72549019607843
+      },
+      "aon_timer_intr_test": {
+        "runs": 84,
+        "unique_target_bins": 24,
+        "mean_target_bins": 22.857142857142858
+      },
+      "aon_timer_csr_rw": {
+        "runs": 1,
+        "unique_target_bins": 10,
+        "mean_target_bins": 10.0
+      },
+      "aon_timer_mem_walk": {
+        "runs": 56,
+        "unique_target_bins": 5,
+        "mean_target_bins": 5.0
+      },
+      "aon_timer_tl_errors": {
+        "runs": 12,
+        "unique_target_bins": 19,
+        "mean_target_bins": 18.916666666666668
+      },
+      "aon_timer_stress_all_with_rand_reset": {
+        "runs": 30,
+        "unique_target_bins": 72,
+        "mean_target_bins": 51.233333333333334
+      },
+      "aon_timer_csr_hw_reset": {
+        "runs": 1,
+        "unique_target_bins": 12,
+        "mean_target_bins": 12.0
+      },
+      "aon_timer_csr_bit_bash": {
+        "runs": 131,
+        "unique_target_bins": 21,
+        "mean_target_bins": 14.877862595419847
+      },
+      "aon_timer_csr_aliasing": {
+        "runs": 2,
+        "unique_target_bins": 18,
+        "mean_target_bins": 15.0
+      },
+      "aon_timer_same_csr_outstanding": {
+        "runs": 1,
+        "unique_target_bins": 12,
+        "mean_target_bins": 12.0
+      },
+      "aon_timer_csr_mem_rw_with_rand_reset": {
+        "runs": 295,
+        "unique_target_bins": 34,
+        "mean_target_bins": 22.491525423728813
+      },
+      "aon_timer_mem_partial_access": {
+        "runs": 59,
+        "unique_target_bins": 5,
+        "mean_target_bins": 5.0
+      },
+      "aon_timer_tl_intg_err": {
+        "runs": 123,
+        "unique_target_bins": 36,
+        "mean_target_bins": 26.617886178861788
+      },
+      "aon_timer_sec_cm": {
+        "runs": 23,
+        "unique_target_bins": 11,
+        "mean_target_bins": 11.0
+      }
+    },
+    "category_700": {
+      "aon_timer_smoke_vseq": {
+        "runs": 86,
+        "unique_target_bins": 1,
+        "mean_target_bins": 1.0
+      },
+      "aon_timer_prescaler_vseq": {
+        "runs": 42,
+        "unique_target_bins": 2,
+        "mean_target_bins": 1.0952380952380953
+      },
+      "aon_timer_jump_vseq": {
+        "runs": 42,
+        "unique_target_bins": 17,
+        "mean_target_bins": 1.4285714285714286
+      },
+      "aon_timer_stress_all_vseq": {
+        "runs": 51,
+        "unique_target_bins": 55,
+        "mean_target_bins": 2.3529411764705883
+      },
+      "aon_timer_intr_test": {
+        "runs": 84,
+        "unique_target_bins": 1,
+        "mean_target_bins": 1.0
+      },
+      "aon_timer_csr_rw": {
+        "runs": 1,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_mem_walk": {
+        "runs": 56,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_tl_errors": {
+        "runs": 12,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_stress_all_with_rand_reset": {
+        "runs": 30,
+        "unique_target_bins": 33,
+        "mean_target_bins": 3.3666666666666667
+      },
+      "aon_timer_csr_hw_reset": {
+        "runs": 1,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_csr_bit_bash": {
+        "runs": 131,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_csr_aliasing": {
+        "runs": 2,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_same_csr_outstanding": {
+        "runs": 1,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_csr_mem_rw_with_rand_reset": {
+        "runs": 295,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_mem_partial_access": {
+        "runs": 59,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_tl_intg_err": {
+        "runs": 123,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      },
+      "aon_timer_sec_cm": {
+        "runs": 23,
+        "unique_target_bins": 0,
+        "mean_target_bins": 0.0
+      }
+    }
+  }
+}

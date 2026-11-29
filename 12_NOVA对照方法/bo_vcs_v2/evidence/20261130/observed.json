@@ -1,0 +1,21 @@
+{
+  "observed_at": "2026-11-30T02:01:15.213879+08:00",
+  "workflow": {
+    "status": "running",
+    "phase": "smoke",
+    "completed": [
+      "physical_qualification_revalidated"
+    ],
+    "observed_at_server": "2026-11-30T01:59:37.519825+08:00",
+    "run_name": "smoke30"
+  },
+  "launch": {
+    "observed_at": "2026-11-30T01:59:27.403895+08:00",
+    "pid": 13776,
+    "work": "<ROOT>/scratch/nova_bo_corrected_17test_20261130",
+    "build": "<ROOT>/scratch/nova_bo_build_20261129_r3",
+    "workflow_log": "<SERVER_HOME>/nova_bo_corrected_workflow_20261130.log",
+    "code_archive_sha256": "836999836aab7cec16c921c50be4eda075f172c20e751fd32df8c2087f01e32e",
+    "old_formal_preserved": true
+  }
+}

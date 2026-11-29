@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "kind": "revalidated_existing_physical_build_qualification",
+  "new_simulations": 0,
+  "checked_original_runs": 97,
+  "source_report_sha256": "0ad5845b56038e12a1540f62003c95ea906d9745dcd4b1ee23369a43bc8643d9",
+  "source_report": "<ROOT>/scratch/nova_bo_17test_20261129_v4/qualification/qualification.json",
+  "simv_sha256": "0b052965c3946bdb3cb6eedaae88bd9a6021892a0737ff179789c7be09b42777",
+  "original_qualification_cpu_seconds": 1630.2400000000002,
+  "original_qualification_wall_seconds": 841.4691109657288,
+  "note": "Same simv/RTL/scoreboard/coverage model and plusarg ABI. New policy is exercised by independent smoke30; old test outcomes are not inserted into its learning history."
+}
