@@ -1,6 +1,9 @@
 {
   "status": "running",
-  "phase": "qualification",
-  "completed": [],
-  "observed_at_server": "2026-11-29T14:38:47.313090+08:00"
+  "phase": "smoke",
+  "completed": [
+    "qualification"
+  ],
+  "observed_at_server": "2026-11-29T14:52:48.821038+08:00",
+  "run_name": "smoke30"
 }

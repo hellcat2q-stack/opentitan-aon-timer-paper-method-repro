@@ -1,0 +1,18 @@
+{
+  "status": "qualification_validation_revised_before_formal",
+  "simulation_runs": 33,
+  "simulation_failures": 0,
+  "original_status": {
+    "status": "failed",
+    "phase": "stopped_for_diagnosis",
+    "completed": [],
+    "observed_at_server": "2026-11-29T14:47:58.115203+08:00",
+    "error": "RuntimeError: Disabled BO differs from repaired V31: investigate before formal"
+  },
+  "original_code_sha256": "e73cf66c8d2cbf9921c9643811494dc776ae5a3046d3171d00805fc9067ad353",
+  "next_code_sha256": "da751d0b37bb38a15ec5b293dd65278ba585a86400ec029ddb0b9eeb963715da",
+  "simv_unchanged": true,
+  "formal_started": false,
+  "interpretation": "Observed same-seed output differences under the rebuilt simulator are retained; exact bitwise stream equivalence is not claimed. New validation checks explicit constraint deactivation, exact protected-source match, raw logs and dense actual distribution samples.",
+  "reuse": "Re-read all 33 successful raw runs and add 64 new low/high-weight real simulations in an independent directory; no failing simulation is reused."
+}

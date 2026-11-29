@@ -1,0 +1,18 @@
+{
+  "observed_at": "2026-11-29T14:51:46.680882+08:00",
+  "status": "metadata_writer_fixed",
+  "earlier_status": {
+    "status": "failed",
+    "phase": "stopped_for_diagnosis",
+    "completed": [],
+    "observed_at_server": "2026-11-29T14:48:15.490804+08:00",
+    "error": "TypeError: dict() got multiple values for keyword argument 'qualification_kind'"
+  },
+  "simulation_runs_available": 43,
+  "simulation_failures": 0,
+  "simulation_retries": 0,
+  "correction": "Merge qualification_kind into reused dictionaries with an explicit overwrite; recover each completed execution.json, preserving IDs/seeds/weights.",
+  "original_code_sha256": "da751d0b37bb38a15ec5b293dd65278ba585a86400ec029ddb0b9eeb963715da",
+  "replacement_code_sha256": "d4d51d04c238097a3964ad261478e5c8182d7452fa94da236ea3eece692b930f",
+  "simv_unchanged": true
+}

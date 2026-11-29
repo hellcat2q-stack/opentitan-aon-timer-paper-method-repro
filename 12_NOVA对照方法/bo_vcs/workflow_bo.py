@@ -15,6 +15,10 @@ from run_bo import HERE, REPO, Backend, load_inputs, read, write, sha, config, m
 from nova_common import verify_sources
 
 
+def qualification_rows(results,jobs):
+    return [{**results[k],'qualification_kind':jobs[k]['kind']} for k in sorted(results)]
+
+
 def qualify(inputs, backend, work, reuse=None):
     target=work/'qualification';target.mkdir(exist_ok=False)
     jobs=[]
@@ -34,23 +38,32 @@ def qualify(inputs, backend, work, reuse=None):
         for repeat in range(16):
             for i,arm in enumerate(['aon_timer_smoke_vseq','aon_timer_jump_vseq']):
                 jobs.append(dict(kind=kind,arm=arm,seed=20261400+2*repeat+i,weights=[value]*5,baseline=False))
-    active={};results={};next_id=0;failed=False;first=time.time()
+    active={};results={};next_id=0;failed=False;first=time.time();reused_count=0
     if reuse is not None:
         earlier=read(reuse.parent/'status.json')
-        if earlier['status']!='failed' or 'Disabled BO differs' not in earlier.get('error',''):
-            raise ValueError('Only a completed all-PASS pilot rejected by exact-stream comparison may be reused')
-        rows=read(reuse/'results.json')
-        if len(rows)!=33 or any(r['status']!='success' for r in rows):raise ValueError('Pilot has incomplete or failed real simulations')
+        expected_errors=['Disabled BO differs',"multiple values for keyword argument 'qualification_kind'"]
+        if earlier['status']!='failed' or not any(s in earlier.get('error','') for s in expected_errors):
+            raise ValueError('Only an all-PASS simulation checkpoint stopped by a documented validation/metadata error may be reused')
+        rows=[];gap=False
+        for rid in range(len(jobs)):
+            f=reuse/'batches'/f'batch_{rid//10}'/str(rid)/'execution.json'
+            if not f.exists():gap=True;continue
+            if gap:raise ValueError('Qualification checkpoint is not a contiguous completed prefix')
+            row=read(f)
+            if row['status']!='success':raise ValueError('Checkpoint includes a failing real simulation; diagnose instead of retrying')
+            rows.append(row)
+        if len(rows)<33:raise ValueError('Qualification checkpoint is incomplete')
         for r in rows:
             rid=r['run_id'];job=jobs[rid]
             assert r['test_id']==job['arm'] and r['seed']==job['seed'] and r['bo_weights']==job['weights']
             base=target/'batches'/f'batch_{rid//10}';base.mkdir(parents=True,exist_ok=True)
             (base/str(rid)).symlink_to((reuse/'batches'/f'batch_{rid//10}'/str(rid)).resolve(),target_is_directory=True)
             results[rid]=r
-        next_id=33;first=min(r['worker_start_time'] for r in rows)
-        write(target/'reuse_record.json',dict(source=str(reuse),runs_reused=33,
+        next_id=len(rows);reused_count=len(rows);first=min(r['worker_start_time'] for r in rows)
+        write(target/'reuse_record.json',dict(source=str(reuse),runs_reused=len(rows),
             reason='Same simulator, inputs, seeds and weights; source/telemetry audit replaces invalid cross-build bitwise-stream assumption.',
-            source_results_sha256=sha(reuse/'results.json'),source_status=earlier))
+            source_execution_sha256={str(r['run_id']):sha(reuse/'batches'/f'batch_{r["run_id"]//10}'/str(r['run_id'])/'execution.json') for r in rows},
+            source_status=earlier))
     with ThreadPoolExecutor(max_workers=10) as executor:
         def fill():
             nonlocal next_id
@@ -63,7 +76,7 @@ def qualify(inputs, backend, work, reuse=None):
             for f in sorted(done,key=lambda x:active[x]):
                 rid=active.pop(f);result,vector,counts=f.result();results[rid]=result
                 failed|=result['status']!='success'
-                write(target/'results.json',[dict(**results[k],qualification_kind=jobs[k]['kind']) for k in sorted(results)])
+                write(target/'results.json',qualification_rows(results,jobs))
                 print(f'QUALIFICATION {len(results)}/{len(jobs)} failed={failed} id={rid} kind={jobs[rid]["kind"]}',flush=True)
             fill()
     if failed: raise RuntimeError('Qualification simulation failed; inspect preserved results and raw logs')
@@ -100,6 +113,11 @@ def qualify(inputs, backend, work, reuse=None):
             samples_here=parse_samples(text);validate_samples(samples_here,job['weights'])
             assert samples_here==read(base/'bo_samples.json')
         assert r['simulator_cpu_seconds'] is not None and r['simulator_cpu_seconds']>=0
+        assert r['simulator_cpu_seconds']==backend.corpus.parse_cpu_seconds(text)
+        command=(raw/'command.txt').read_text().split()
+        assert f'+ntb_random_seed={job["seed"]}' in command
+        assert f'+UVM_TEST_SEQ={entry["sequence"]}' in command
+        assert all(arg in command for arg in plusargs(job['weights'])+entry['run_options'])
     samples={}
     for kind in ['low','high']:
         samples[kind]=[]
@@ -121,7 +139,7 @@ def qualify(inputs, backend, work, reuse=None):
     report.update(disabled_added_constraint_mode_off_verified_from_source=True,
         disabled_bitwise_stream_match=all(r['raw_counts_equal'] for r in comparisons),
         disabled_check_limit='Same-seed raw counters are reported, not required equal across VCS recompilation. Semantic opt-out is verified by exact patch/source match, constraint_mode deactivation, actual telemetry, unchanged protected sources and passing real tests.',
-        qualification_runs_reused=33 if reuse is not None else 0,
+        qualification_runs_reused=reused_count,
         simulator_cpu_accounting_complete=True)
     write(target/'qualification.json',report)
     if not distribution_pass: raise RuntimeError('Actual distribution shift not demonstrated; inspect qualification.json')

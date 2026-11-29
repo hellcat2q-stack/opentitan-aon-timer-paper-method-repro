@@ -1,0 +1,86 @@
+{
+  "status": "pass",
+  "simulation_runs": 97,
+  "failed": 0,
+  "retried": 0,
+  "official_test_ids_checked": 17,
+  "disabled_same_seed_exact_raw_count_comparison": [
+    {
+      "test_id": "aon_timer_smoke_vseq",
+      "baseline_run": 0,
+      "disabled_run": 1,
+      "raw_counts_equal": false
+    },
+    {
+      "test_id": "aon_timer_prescaler_vseq",
+      "baseline_run": 2,
+      "disabled_run": 3,
+      "raw_counts_equal": false
+    },
+    {
+      "test_id": "aon_timer_jump_vseq",
+      "baseline_run": 4,
+      "disabled_run": 5,
+      "raw_counts_equal": false
+    },
+    {
+      "test_id": "aon_timer_stress_all_vseq",
+      "baseline_run": 6,
+      "disabled_run": 7,
+      "raw_counts_equal": false
+    }
+  ],
+  "distribution_samples": {
+    "low": 49,
+    "high": 49
+  },
+  "distribution_statistics": [
+    {
+      "field": "b0",
+      "low": 0.061224489795918366,
+      "high": 0.9591836734693877,
+      "difference": 0.8979591836734694
+    },
+    {
+      "field": "b1",
+      "low": 0.04081632653061224,
+      "high": 0.9183673469387755,
+      "difference": 0.8775510204081632
+    },
+    {
+      "field": "b2",
+      "low": 0.12244897959183673,
+      "high": 0.9387755102040817,
+      "difference": 0.8163265306122449
+    },
+    {
+      "field": "b3",
+      "low": 0.08163265306122448,
+      "high": 0.9795918367346939,
+      "difference": 0.8979591836734694
+    },
+    {
+      "field": "wg",
+      "low": 0.02040816326530612,
+      "high": 0.9591836734693877,
+      "difference": 0.9387755102040816
+    },
+    {
+      "field": "dg",
+      "low": 0.0,
+      "high": 1.0,
+      "difference": 1.0
+    }
+  ],
+  "distribution_check_pass": true,
+  "simulator_cpu_seconds": 1630.2400000000002,
+  "wall_seconds": 841.4691109657288,
+  "all_4507_bin_identities_preserved": true,
+  "all_uvm_pass": true,
+  "build_manifest_sha256": "4a756557214315dbd152d137ab0847c9522182b0a4a824510ad31ba5ef419494",
+  "disabled_added_constraint_mode_off_verified_from_source": true,
+  "disabled_bitwise_stream_match": false,
+  "disabled_check_limit": "Same-seed raw counters are reported, not required equal across VCS recompilation. Semantic opt-out is verified by exact patch/source match, constraint_mode deactivation, actual telemetry, unchanged protected sources and passing real tests.",
+  "qualification_runs_reused": 43,
+  "simulator_cpu_accounting_complete": true
+}

@@ -1,18 +1,21 @@
 {
-  "observed_at": "2026-11-29T14:44:39.129253+08:00",
+  "observed_at": "2026-11-29T14:54:30.607298+08:00",
   "workflow": {
     "status": "running",
-    "phase": "qualification",
-    "completed": [],
-    "observed_at_server": "2026-11-29T14:38:47.313090+08:00"
+    "phase": "smoke",
+    "completed": [
+      "qualification"
+    ],
+    "observed_at_server": "2026-11-29T14:52:48.821038+08:00",
+    "run_name": "smoke30"
   },
-  "work": "<ROOT>/scratch/nova_bo_17test_20261129_v2",
+  "work": "<ROOT>/scratch/nova_bo_17test_20261129_v4",
   "build": "<ROOT>/scratch/nova_bo_build_20261129_r3",
   "launch": {
-    "pid": 147058,
-    "work": "<ROOT>/scratch/nova_bo_17test_20261129_v2",
+    "pid": 177488,
+    "work": "<ROOT>/scratch/nova_bo_17test_20261129_v4",
     "build": "<ROOT>/scratch/nova_bo_build_20261129_r3",
-    "workflow_log": "<SERVER_HOME>/nova_bo_workflow_20261129_v2.log",
-    "archive_sha256": "e73cf66c8d2cbf9921c9643811494dc776ae5a3046d3171d00805fc9067ad353"
+    "workflow_log": "<SERVER_HOME>/nova_bo_workflow_20261129_v4.log",
+    "archive_sha256": "d4d51d04c238097a3964ad261478e5c8182d7452fa94da236ea3eece692b930f"
   }
 }

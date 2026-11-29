@@ -71,6 +71,11 @@ class BayesTests(unittest.TestCase):
         line='NOVA_BO_SAMPLE enabled=0 type=aon_timer_prescaler_vseq '+' '.join(f'p{i}=50' for i in range(5))+' '+' '.join(f'b{i}=0' for i in range(4))+' wg=2710718877 dg=3541859553'
         validate_samples(parse_samples(line),None)
 
+    def test_reused_qualification_metadata_merges_once(self):
+        from workflow_bo import qualification_rows
+        result=qualification_rows({0:{'run_id':0,'qualification_kind':'low'}},[{'kind':'high'}])
+        self.assertEqual(result,[{'run_id':0,'qualification_kind':'high'}])
+
     def test_scheduler_audit_and_tamper_detection(self):
         # These fixtures are temporary synthetic data, never VCS evidence.
         inputs=load_inputs();entries=inputs['entries'];names=inputs['names'];vector=inputs['history'][0][1].tolist()

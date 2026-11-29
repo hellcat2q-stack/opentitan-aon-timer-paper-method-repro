@@ -50,5 +50,8 @@
   "correction": "Five distribution weights only; prescaler gap excluded; no DUT, scoreboard, coverage-model or original body/CSR-write changes.",
   "old_archive_sha256": "b944e5416895e563b210dcdf0fd39577d48e197ac8cb11697f37da9fff115a6e",
   "replacement_archive_sha256": "e73cf66c8d2cbf9921c9643811494dc776ae5a3046d3171d00805fc9067ad353",
-  "note": "Cancelled unfinished qualification attempts are retained, not relabeled PASS or retried into any formal budget."
+  "note": "Cancelled unfinished qualification attempts are retained, not relabeled PASS or retried into any formal budget.",
+  "development_cpu_accounting_complete": false,
+  "cancelled_active_cpu_seconds": null,
+  "cost_limit": "136.45 simulator CPU seconds cover completed early-development attempts only; cancelled active attempts have no final simulator CPU report. No cancelled attempt is reported as zero CPU."
 }
