@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "phase": "complete",
+  "completed": [
+    "physical_qualification_revalidated",
+    "smoke",
+    "formal"
+  ],
+  "observed_at_server": "2026-11-30T09:04:53.786934+08:00",
+  "run_name": "formal1000"
+}
