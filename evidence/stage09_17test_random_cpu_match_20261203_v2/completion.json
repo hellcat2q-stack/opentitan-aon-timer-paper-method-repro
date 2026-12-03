@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "workflow": {
+    "status": "pass",
+    "completed_phases": [
+      "smoke",
+      "formal"
+    ],
+    "phase": "complete",
+    "observed_at_server": "2026-12-04T00:55:21.535240+08:00",
+    "run_name": "stage09_17test_random_cpu_match_20261203_v2_formal",
+    "cpu_budget_seconds": 228945.62000000005
+  },
+  "raw_logs_and_vdbs_exported": false,
+  "source_frozen_manifest_sha256": "5c2979ace241200800c0da87c8666fe5d4e0dd2946ea68160fe36e74f3b973c3",
+  "formal_evidence_manifest_sha256": "a26cb36b1d5904ec68853b199f1e9c1a2dd1441d25e40f8d19fbe8af52795e62"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "source_document_sha256": "5c4cb0db6dcb30eea8ffa8be9eb0b63113815c911e2a24432043bbe74392e8d9",
+  "updated_document_sha256": "f1d4893643ea5934e06a79ad236b8e5a4a589489384b0231e7254d8e5e3bafac",
+  "backup_sha256": "5c4cb0db6dcb30eea8ffa8be9eb0b63113815c911e2a24432043bbe74392e8d9",
+  "changed_ooxml_members": [
+    "word/document.xml",
+    "word/media/image3.png",
+    "word/media/image4.png"
+  ],
+  "four_test_body_and_media_unchanged": true,
+  "four_test_pages_pixel_identical": {
+    "1": true,
+    "2": true
+  },
+  "pages": 4,
+  "all_four_pages_visually_inspected": true,
+  "render_engine": "Native read-only COM export then packaged render_docx.py with bundled Poppler",
+  "render_pdf_sha256": "d384ffa1a2a212330b92da84715d1c33369af4a3dd607238899396ff9d1cd7ef",
+  "cpu_figure_full_and_random_endpoint_hours": 63.59600555555557,
+  "random_last_complete_feedback_cpu_hours": 63.557599999999994,
+  "last_step_held_seconds": 138.26000000005,
+  "no_over_budget_feedback_credited": true,
+  "notes": "Original footer/style/date preserved in this scoped edit; final experimental provenance has the actual server completion time."
+}

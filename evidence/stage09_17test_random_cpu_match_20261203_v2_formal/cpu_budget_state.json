@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "submitted": 4454,
+  "completed": 4454,
+  "failed": 0,
+  "active": 0,
+  "coverage_bins": 3929,
+  "denominator": 4507,
+  "cpu_seconds": 236095.99,
+  "cpu_hours": 65.58221944444445,
+  "cpu_budget_seconds": 228945.62000000005,
+  "stop_reason": "cpu_budget_reached",
+  "wall_seconds": 31713.94225358963,
+  "observed_at_epoch": 1796316651.4929082
+}

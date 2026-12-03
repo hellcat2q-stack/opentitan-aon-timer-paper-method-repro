@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "matching_fields": {
+    "initial_csv_sha256": true,
+    "mapping_sha256": true,
+    "author_source_sha256": true,
+    "baseline_source_sha256": true,
+    "conversion_source_sha256": true,
+    "corpus_source_sha256": true,
+    "simv_sha256": true,
+    "catalog_sha256": true,
+    "canonical_report_sha256": true,
+    "workers": true,
+    "seed": true,
+    "logical_batch_size": true,
+    "initial_runs": true,
+    "initial_union": true,
+    "bin_count": true,
+    "sequence_pool": true,
+    "test_catalog_entries": true
+  },
+  "scope": "Same frozen Full inputs/backend; only Random selection and CPU stop differ"
+}

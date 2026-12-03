@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "cpu_budget_seconds": 228945.62000000005,
+  "cpu_budget_hours": 63.59600555555557,
+  "budget_prefix_completed": 4444,
+  "budget_prefix_cpu_seconds": 228807.36,
+  "unspent_before_next_complete_feedback_seconds": 138.26000000005,
+  "budget_covered_bins": 3919,
+  "budget_coverage_percent": 86.9536276902596,
+  "budget_prefix_wall_seconds": 29940.1883456707,
+  "actual_completed_including_drain": 4454,
+  "actual_cpu_seconds_including_drain": 236095.99,
+  "actual_coverage_bins_including_drain": 3929,
+  "over_budget_cpu_seconds_including_drain": 7150.36999999995,
+  "excluded_crossing_and_drain_feedback_count": 10,
+  "scoring": "last complete feedback at/below target; hold post-step to target, no linear interpolation",
+  "full_reference_summary_sha256": "ccd0d738ce8c498588551bbc726db387cb188c44d80fcf763fc48f503528e631",
+  "all_other_methods_untouched": true
+}

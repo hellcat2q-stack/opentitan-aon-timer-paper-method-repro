@@ -27,6 +27,7 @@ evidence/stage09_partial_document_snapshot_*/* -text whitespace=blank-at-eol,bla
 09_*/tools/*v31.py text eol=lf
 evidence/stage09_17test_v31*/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
 evidence/stage09_17test_random_cpu_match_*/* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+evidence/stage09_17test_random_cpu_match_*_review/*.svg -text whitespace=-blank-at-eol
 09_*/cpu_budget_random_*/*.py text eol=lf
 08_*/tools/verify_stage08_uvm_replay.py text eol=lf
 08_*/tests/test_stage08_uvm_replay.py text eol=lf

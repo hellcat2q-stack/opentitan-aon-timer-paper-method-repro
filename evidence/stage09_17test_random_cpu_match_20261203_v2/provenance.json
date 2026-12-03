@@ -1,0 +1,73 @@
+{
+  "work_name": "stage09_17test_random_cpu_match_20261203_v2",
+  "metadata": {
+    "launch.json": {
+      "pid": 199991,
+      "command": [
+        "<ROOT>/.venv/bin/python",
+        "-u",
+        "<ROOT>/scratch/stage09_17test_random_cpu_match_20261203_v2/extension/workflow.py",
+        "--root",
+        "<ROOT>"
+      ],
+      "launched_at": "2026-12-03T15:46:42.647983+08:00"
+    },
+    "preregistration.json": {
+      "schema": "stage09-random-full-cpu-match-v1",
+      "method": "RandomSelection",
+      "created_at_server": "2026-12-03T15:46:42.461737+08:00",
+      "reference_full": "stage09_17test_v31_Full_full1000_20261125",
+      "reference_full_summary_sha256": "ccd0d738ce8c498588551bbc726db387cb188c44d80fcf763fc48f503528e631",
+      "reference_full_protocol_sha256": "dd74b18941e97645f23522a47cc5b7829a0bd1fa9d957e4e4bb7aabc01d52355",
+      "cpu_budget_seconds": 228945.62000000005,
+      "cpu_budget_hours": 63.59600555555557,
+      "smoke_cpu_budget_seconds": 300.0,
+      "count_cap": null,
+      "workers": 10,
+      "seed": 42,
+      "initial_runs": 39,
+      "initial_union_bins": 508,
+      "bin_count": 4507,
+      "steering": false,
+      "retry": false,
+      "other_methods_rerun": false,
+      "fresh_run": "smoke and formal each restart from frozen39; do not reuse prior Random feedback",
+      "stopping": "sum simulator CPU from completed feedback; at first sum >= target stop new submissions, drain all in-flight",
+      "scoring": "longest feedback prefix with cumulative CPU <= target; no crossing/overshoot feedback credited; post-step held to target",
+      "cpu_excludes": "initial39, smoke, URG/coverage parsing/selector CPU; matches original Full simulator-CPU metric",
+      "failure_gate": "preserve failing attempt and drain; stop workflow without retry or changed seed",
+      "acceptance": "zero failure, hash-chain/vector/reward/arm/UVM/raw-CPU audits; independent URG all-attempt and budget-prefix unions",
+      "frozen_manifest_sha256": "5c2979ace241200800c0da87c8666fe5d4e0dd2946ea68160fe36e74f3b973c3"
+    },
+    "patch_audit.json": {
+      "status": "pass",
+      "source_adapter_sha256": "42d6f7e0cf4beba10ad07d5536c48885b4b6dd5a63c475cce386921e9882ab5f",
+      "cpu_adapter_sha256": "e49b86a1e6682ca520009bcea3a4b3e6a5fbc96253399cc9cca7eb18a8b0f553",
+      "replaced_spans": [
+        "import numpy as np",
+        "    args = parser.parse_args()",
+        "seed_list = [rng.randint(1, 2**31 - 1) for _ in range(args.submissions)]",
+        "random_schedule = [selection_rng.choice(sequences) for _ in range(args.submissions)]",
+        "\"budget\": args.submissions, \"logical_batch_size\": args.batch_size,",
+        "\"logical_batches\": args.submissions // args.batch_size, \"workers\": args.workers,",
+        "\"status\": \"completed\" if self.completed == args.submissions else \"incomplete\",",
+        "    runner.run_all_batches()",
+        "    return 0 if runner.completed == args.submissions else 1"
+      ],
+      "backend_methods_unchanged": [
+        "run_single_test",
+        "process_completed_run",
+        "submit_next_test"
+      ],
+      "random_policy_unchanged": "uniform replacement, catalog order, seed42 separate deterministic streams",
+      "original_methods_and_results_preserved": true
+    }
+  },
+  "frozen_manifest_sha256": "5c2979ace241200800c0da87c8666fe5d4e0dd2946ea68160fe36e74f3b973c3",
+  "extension_sha256": {
+    "cpu_budget_loop.py": "7931aa40898337326bfdd3a659448043a3724764f91dfd77f97664299423cd3e",
+    "workflow.py": "67635810a69e850f68d0043dc11cf86fd6a81dcdf7e0b69a8b4835a59f2531aa",
+    "audit_cpu_budget.py": "adf6f1e0af33a205c4e67cdde57fc08539d0efea9a415a3d4eaa8e8d427847ac",
+    "test_cpu_budget.py": "6c078cd31f5d6d58972071e661939bdff76f343b56f805e566ae30d10d87ae9c"
+  }
+}

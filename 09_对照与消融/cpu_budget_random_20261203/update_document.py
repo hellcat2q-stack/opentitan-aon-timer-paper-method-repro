@@ -92,9 +92,9 @@ def main():
 
     def plot(field, filename):
         cpu_plot = field.startswith("accumulated")
-        fig, axes = plt.subplots(2, 1, figsize=(9.5, 8.5), sharex=True,
+        fig, axes = plt.subplots(2, 1, figsize=(9.5, 7.8 if cpu_plot else 8.5), sharex=True,
                                  gridspec_kw={"height_ratios": [1, 1.18]})
-        fig.subplots_adjust(left=.10, right=.96, top=.89, bottom=.215, hspace=.29)
+        fig.subplots_adjust(left=.10, right=.96, top=.89, bottom=.19 if cpu_plot else .215, hspace=.29)
         fig.suptitle("17-test  相同 CPU 预算对照" if cpu_plot else "17-test  覆盖率随墙钟时间变化", fontsize=17, y=.98)
         label = "累计仿真 CPU 时间（小时）" if cpu_plot else "墙钟时间（小时）"
         for method, color, style, marker in zip(METHODS, COLORS, STYLES, MARKERS):
@@ -115,14 +115,14 @@ def main():
                 # end markers; viewport-cropped other methods get no end marker.
                 original_end = float(data[method]["curve"][-1][field])
                 if not cpu_plot or method in ("Full", "RandomSelection") or original_end <= target:
-                    ax.plot(x[-1], y[-1], marker=marker, color=color, ms=6, clip_on=False,
+                    ax.plot(x[-1], y[-1], marker=marker, color=color, ms=6, clip_on=True,
                             zorder=7, linestyle="none")
         for ax in axes:
             ax.set_ylabel("功能覆盖率（%）", fontsize=14)
             ax.spines[["top", "right"]].set_visible(False)
             ax.grid(color="#DADDE2", linewidth=.6, alpha=.8)
             if cpu_plot:
-                ax.set_xlim(0, target / 3600)
+                ax.set_xlim(0, target / 3600 + .8)
                 ax.set_xticks([0, 10, 20, 30, 40, 50, target/3600],
                               ["0", "10", "20", "30", "40", "50", "63.596"])
                 ax.axvline(target/3600, color="#333333", lw=1, ls="--", alpha=.6, clip_on=False)
@@ -167,7 +167,11 @@ def main():
                  f"同预算下 Full 为 {full['final_coverage_percent']:.2f}%，Random 为 {endpoint['budget_coverage_percent']:.2f}%，"
                  f"Full {'高' if gap >= 0 else '低'} {abs(gap):.2f} 个百分点。全部仿真均为 0 失败、0 重试；其他五种方法沿用已审计结果。")
     replace_text(body[14], statement)
-    replace_text(body[18], "图 8  17-test 累计仿真 CPU 时间与覆盖率。横轴统一显示至 63.596 小时，Full 与 Random 终点对齐；其他曲线仅截取显示窗口。下图放大 80%至95%，每格 1 个百分点。")
+    replace_text(body[18], "图 8  17-test 累计仿真 CPU 时间与覆盖率。以 63.596 小时为共同截止点，Full 与 Random 终点对齐；其他曲线仅截取显示窗口。下图放大 80%至95%，每格 1 个百分点。")
+    # Keep the chart's width and typography; reduce excess vertical space so
+    # the explicit budget note stays with its table on the same page.
+    for extent in body[17].xpath(".//*[@cx and @cy]"):
+        extent.set("cy", str(round(int(extent.get("cy")) * 7.8 / 8.5)))
     table = body[19]
     table_rows = table.findall("w:tr", NS)
     assert len(table_rows) == 6
@@ -185,10 +189,23 @@ def main():
                       f"{s['accumulated_simulator_cpu_seconds_all_attempts']/3600:.2f}"]
         for cell, value in zip(row.findall("w:tc", NS), values): replace_text(cell, value)
     replace_text(body[20],
-        f"* Random 以共同 CPU 预算计分：最后完整反馈为 {endpoint['budget_prefix_cpu_seconds']/3600:.6f} 小时，"
-        f"余下 {endpoint['unspent_before_next_complete_feedback_seconds']:.2f} 秒阶梯保持至终点。"
-        f"实际共完成 {endpoint['actual_completed_including_drain']} 次、耗用 {endpoint['actual_cpu_seconds_including_drain']/3600:.6f} CPU 小时；"
-        f"越界及收尾 {endpoint['excluded_crossing_and_drain_feedback_count']} 次不计入同预算覆盖率。其他行均列原 1000 次终值。")
+        f"* Random 预算内为 {endpoint['budget_prefix_completed']} 次、{endpoint['budget_prefix_cpu_seconds']/3600:.6f} CPU 小时；"
+        f"余 {endpoint['unspent_before_next_complete_feedback_seconds']:.2f} 秒保持最后覆盖率至共同终点。"
+        f"含收尾实际 {endpoint['actual_completed_including_drain']} 次、{endpoint['actual_cpu_seconds_including_drain']/3600:.6f} CPU 小时，"
+        f"额外 {endpoint['excluded_crossing_and_drain_feedback_count']} 次未计入同预算覆盖率。其他方法列原 1000 次终值。")
+    for run in body[20].findall("w:r", NS):
+        props = run.find("w:rPr", NS)
+        if props is None: props = ET.SubElement(run, "{" + NS["w"] + "}rPr")
+        for tag in ("sz", "szCs"):
+            size = props.find("w:" + tag, NS)
+            if size is None: size = ET.SubElement(props, "{" + NS["w"] + "}" + tag)
+            size.set("{" + NS["w"] + "}val", "18")
+    props = body[20].find("w:pPr", NS)
+    if props is None: props = ET.SubElement(body[20], "{" + NS["w"] + "}pPr")
+    spacing = props.find("w:spacing", NS)
+    if spacing is None: spacing = ET.SubElement(props, "{" + NS["w"] + "}spacing")
+    for name, value in (("before", "80"), ("after", "0"), ("line", "240"), ("lineRule", "auto")):
+        spacing.set("{" + NS["w"] + "}" + name, value)
     assert before_prefix == [ET.tostring(e) for e in list(body)[:11]]
     changed = {"word/document.xml": ET.tostring(tree, encoding="UTF-8", xml_declaration=True, standalone=True),
                "word/media/image3.png": wall_image.read_bytes(), "word/media/image4.png": cpu_image.read_bytes()}
