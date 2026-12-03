@@ -1,0 +1,252 @@
+{
+  "schema": "stage09-catalog-arm-state-v1",
+  "successful_run_counts": {
+    "aon_timer_smoke_vseq": 4,
+    "aon_timer_prescaler_vseq": 3,
+    "aon_timer_jump_vseq": 6,
+    "aon_timer_stress_all_vseq": 6,
+    "aon_timer_intr_test": 2,
+    "aon_timer_csr_rw": 1,
+    "aon_timer_mem_walk": 4,
+    "aon_timer_tl_errors": 6,
+    "aon_timer_stress_all_with_rand_reset": 4,
+    "aon_timer_csr_hw_reset": 2,
+    "aon_timer_csr_bit_bash": 2,
+    "aon_timer_csr_aliasing": 3,
+    "aon_timer_same_csr_outstanding": 2,
+    "aon_timer_csr_mem_rw_with_rand_reset": 3,
+    "aon_timer_mem_partial_access": 2,
+    "aon_timer_tl_intg_err": 0,
+    "aon_timer_sec_cm": 1
+  },
+  "gain_history": {
+    "aon_timer_smoke_vseq": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "aon_timer_prescaler_vseq": [
+      0,
+      0,
+      0
+    ],
+    "aon_timer_jump_vseq": [
+      1,
+      3,
+      6,
+      4,
+      3,
+      3
+    ],
+    "aon_timer_stress_all_vseq": [
+      9,
+      39,
+      12,
+      14,
+      27,
+      27
+    ],
+    "aon_timer_intr_test": [
+      0,
+      0
+    ],
+    "aon_timer_csr_rw": [
+      0
+    ],
+    "aon_timer_mem_walk": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "aon_timer_tl_errors": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "aon_timer_stress_all_with_rand_reset": [
+      16,
+      8,
+      12,
+      45
+    ],
+    "aon_timer_csr_hw_reset": [
+      0,
+      0
+    ],
+    "aon_timer_csr_bit_bash": [
+      0,
+      0
+    ],
+    "aon_timer_csr_aliasing": [
+      0,
+      0,
+      0
+    ],
+    "aon_timer_same_csr_outstanding": [
+      0,
+      0
+    ],
+    "aon_timer_csr_mem_rw_with_rand_reset": [
+      17,
+      0,
+      0
+    ],
+    "aon_timer_mem_partial_access": [
+      0,
+      0
+    ],
+    "aon_timer_tl_intg_err": [],
+    "aon_timer_sec_cm": [
+      5
+    ]
+  },
+  "runtime_history": {
+    "aon_timer_smoke_vseq": [
+      1.65,
+      1.69,
+      1.44,
+      1.23,
+      2.15,
+      2.07,
+      1.58,
+      2.06,
+      0.96,
+      1.21,
+      1.78,
+      1.05,
+      1.17,
+      1.19
+    ],
+    "aon_timer_prescaler_vseq": [
+      7.74,
+      102.67,
+      70.18,
+      4.6,
+      10.92,
+      141.99,
+      6.33,
+      111.82,
+      143.03,
+      91.41,
+      47.33,
+      20.86,
+      8.36
+    ],
+    "aon_timer_jump_vseq": [
+      1.23,
+      1.36,
+      1.12,
+      1.23,
+      1.75,
+      2.41,
+      1.84,
+      1.19,
+      1.46,
+      2.79,
+      1.24,
+      2.09,
+      2.44,
+      1.98,
+      1.02,
+      1.71
+    ],
+    "aon_timer_stress_all_vseq": [
+      124.08,
+      94.22,
+      133.32,
+      530.85,
+      142.86,
+      1174.04,
+      897.91,
+      157.57,
+      938.75,
+      51.34,
+      106.29,
+      429.72,
+      626.73,
+      485.79,
+      567.77
+    ],
+    "aon_timer_intr_test": [
+      0.86,
+      1.08
+    ],
+    "aon_timer_csr_rw": [
+      2.1
+    ],
+    "aon_timer_mem_walk": [
+      1.6,
+      0.82,
+      1.71,
+      1.04
+    ],
+    "aon_timer_tl_errors": [
+      3.57,
+      3.57,
+      3.88,
+      2.93,
+      3.69,
+      3.66
+    ],
+    "aon_timer_stress_all_with_rand_reset": [
+      240.73,
+      239.08,
+      649.42,
+      759.47
+    ],
+    "aon_timer_csr_hw_reset": [
+      1.37,
+      2.74
+    ],
+    "aon_timer_csr_bit_bash": [
+      4.03,
+      20.33
+    ],
+    "aon_timer_csr_aliasing": [
+      1.06,
+      1.28,
+      2.06
+    ],
+    "aon_timer_same_csr_outstanding": [
+      1.5,
+      2.32
+    ],
+    "aon_timer_csr_mem_rw_with_rand_reset": [
+      1.23,
+      1.35,
+      1.88
+    ],
+    "aon_timer_mem_partial_access": [
+      0.98,
+      1.45
+    ],
+    "aon_timer_tl_intg_err": [],
+    "aon_timer_sec_cm": [
+      5.39
+    ]
+  },
+  "historical_vector_counts": {
+    "aon_timer_smoke_vseq": 14,
+    "aon_timer_prescaler_vseq": 13,
+    "aon_timer_jump_vseq": 16,
+    "aon_timer_stress_all_vseq": 15,
+    "aon_timer_intr_test": 2,
+    "aon_timer_csr_rw": 1,
+    "aon_timer_mem_walk": 4,
+    "aon_timer_tl_errors": 6,
+    "aon_timer_stress_all_with_rand_reset": 4,
+    "aon_timer_csr_hw_reset": 2,
+    "aon_timer_csr_bit_bash": 2,
+    "aon_timer_csr_aliasing": 3,
+    "aon_timer_same_csr_outstanding": 2,
+    "aon_timer_csr_mem_rw_with_rand_reset": 3,
+    "aon_timer_mem_partial_access": 2,
+    "aon_timer_tl_intg_err": 0,
+    "aon_timer_sec_cm": 1
+  }
+}

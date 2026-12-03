@@ -94,7 +94,7 @@ def main():
         cpu_plot = field.startswith("accumulated")
         fig, axes = plt.subplots(2, 1, figsize=(9.5, 8.5), sharex=True,
                                  gridspec_kw={"height_ratios": [1, 1.18]})
-        fig.subplots_adjust(left=.10, right=.98, top=.89, bottom=.215, hspace=.29)
+        fig.subplots_adjust(left=.10, right=.96, top=.89, bottom=.215, hspace=.29)
         fig.suptitle("17-test  相同 CPU 预算对照" if cpu_plot else "17-test  覆盖率随墙钟时间变化", fontsize=17, y=.98)
         label = "累计仿真 CPU 时间（小时）" if cpu_plot else "墙钟时间（小时）"
         for method, color, style, marker in zip(METHODS, COLORS, STYLES, MARKERS):
